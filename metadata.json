@@ -1,0 +1,6 @@
+{
+  "name": "Creative Agency Portfolio",
+  "description": "A modern minimalist portfolio for a creative agency, showcasing premium work, smooth parallax transitions, and an interactive scroll morph hero.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
